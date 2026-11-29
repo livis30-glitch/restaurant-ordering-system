@@ -11,13 +11,13 @@
     "ordering",
     "node"
   ],
-  "homepage": "https://github.com/SithScript/restaurant-ordering-system#readme",
+  "homepage": "https://github.com/livis30-glitch/restaurant-ordering-system#readme",
   "bugs": {
-    "url": "https://github.com/SithScript/restaurant-ordering-system/issues"
+    "url": "https://github.com/livis30-glitch/restaurant-ordering-system/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SithScript/restaurant-ordering-system.git"
+    "url": "git+https://github.com/livis30-glitch/restaurant-ordering-system.git"
   },
   "license": "ISC",
   "author": "Lívia Moreira Parra",
